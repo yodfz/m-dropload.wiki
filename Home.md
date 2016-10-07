@@ -1,6 +1,6 @@
 Welcome to the m-dropload wiki!
 
-1.How do install?
+[1.How do install?](How-to-install)
 
 2.using in vue
 
